@@ -1,0 +1,20 @@
+{
+	"_about": "Where an animal in Unreal differs from its Godot numbers, on purpose. Property names of UAnimalSpecies. Balance was measured with Tools/matchups.sh.",
+	"bear": { "PawGrip": 1.0, "Hug": 1.0,"Blood": 165.0, "ClawPower": 1.95, "Stability": 1.75 },
+	"gorilla": { "PawGrip": 1.0, "Stability": 1.05, "BluntPower": 1.0, "FracturePower": 1.2, "WalkSpeedScale": 1.1 },
+	"tiger": { "Stability": 1.4, "ClawPower": 1.12, "Blood": 112.0 },
+	"crocodile": { "Sprawl": 14.0, "BitePower": 1.12, "CrushPower": 0.56 },
+	"kangaroo": { "BluntPower": 1.65, "FracturePower": 1.0, "Stability": 1.45, "Blood": 120.0, "Weave": 27.0, "KickPower": 1.3, "KickDrive": 720.0, "HopLift": 105.0, "TailStand": 0.9 },
+	"direwolf": { "Footwork": 780.0, "BleedPower": 2.2, "Stability": 1.6, "Blood": 110.0, "BitePower": 1.6 },
+	"lion": { "ClawHook": 1.0, "TurnPace": 0.9, "WalkSpeedScale": 1.1, "BitePower": 1.35, "Blood": 116.0 },
+	"hippo": { "BitePower": 2.5, "CrushPower": 0.25, "FracturePower": 0.5, "WalkSpeedScale": 0.92, "JawGrip": 1.25, "JawHoldTime": 2.5, "JawForce": 120000.0, "Skull": 3.1, "Blood": 98.0, "Stability": 2.1, "BleedPower": 0.6, "BluntPower": 0.95, "Charge": 700.0, "HeadSwing": 1.0, "SolidJaw": 1.0, "TurnPace": 0.37 },
+	"titanis": { "Hock": 1.0, "LegKick": 1.0, "Beak": 1.25,
+		"Stability": 1.6,
+		"Blood": 145.0,
+		"Skull": 1.8,
+		"BluntPower": 1.12, "Charge": 640.0 },
+	"eagle": { "Hock": 1.0,
+		"Stability": 1.3,
+		"Blood": 112.0,
+		"ClawPower": 2.4, "LegKick": 0.8, "Wings": 108.0 }
+}

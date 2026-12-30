@@ -1,0 +1,1343 @@
+{
+  "id": "tiger",
+  "display_name": "TIGER",
+  "units": "cm, kg, degrees; axes X forward, Y right, Z up. Torque in kg*cm2/s2 (Unreal's own unit; divide by 10000 for N*m). Pitch: + is nose up, limbs swing forward.",
+  "total_mass": 44.2,
+  "whole_animal": {
+    "id": "tiger",
+    "display_name": "TIGER",
+    "title": "THE AMBUSH",
+    "blurb": "Coiled spring, bad intentions.\nCrouch, launch, hold on, bite.",
+    "traits": [
+      "POUNCES from across the clearing",
+      "PINS with its front paws",
+      "Misses land it in trouble"
+    ],
+    "stats": {
+      "SLASH": 0.8,
+      "BITE": 0.85,
+      "SMASH": 0.25,
+      "LEAP": 1.0,
+      "GRAPPLE": 0.75
+    },
+    "accent": "#ff7a1a",
+    "rear_up_deg": -58.0,
+    "lean_down_deg": 16.0,
+    "righting_torque": 10000000.0,
+    "stability": 1.1,
+    "leap_speed": 980.0,
+    "leap_angle_deg": 27.0,
+    "leap_charge_time": 0.38,
+    "leap_reach": true,
+    "jaw_grip": 1.2,
+    "jaw_hold_time": 3.2,
+    "jaw_force": 70000.0,
+    "crush_power": 0.45,
+    "roll_power": 0.0,
+    "paw_grip": 1.2,
+    "gait_hz": 2.3,
+    "hip_swing_deg": 28.0,
+    "knee_lift_deg": 48.0,
+    "shoulder_swing_deg": 26.0,
+    "elbow_lift_deg": 44.0,
+    "walk_speed_scale": 1.75,
+    "claw_power": 0.9,
+    "bite_power": 1.3,
+    "mouth": [
+      66.0,
+      15.0
+    ],
+    "mouth_radius": 33.6,
+    "mouth_length": 0.0,
+    "blunt_power": 0.62,
+    "fracture_power": 0.45,
+    "overhand_bonus": 1.15,
+    "blood": 108.0,
+    "front_carry": 0.25,
+    "skull": 1.05
+  },
+  "bodies": [
+    {
+      "bone": "pelvis",
+      "label": "BELLY",
+      "parent": "root",
+      "group": "torso",
+      "side": "",
+      "joint_in_parent": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_at_rest": [
+        0.0,
+        0.0,
+        137.81
+      ],
+      "world_pitch_at_rest": 2.0,
+      "mass": 7.6,
+      "center_of_mass": [
+        24.0,
+        0.0,
+        -2.0
+      ],
+      "inertia_kg_cm2": 10974.4,
+      "friction": 0.35,
+      "capsules": [
+        {
+          "tag": "body",
+          "from": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "to": [
+            56.0,
+            0.0,
+            -3.0
+          ],
+          "radius": 34.0,
+          "unreal_sphyl_length": 56.08
+        }
+      ],
+      "joint": {},
+      "combat": {
+        "weapon": 0.7,
+        "bone_strength": 13.0,
+        "toughness": 1.81,
+        "vital": true
+      },
+      "regions": [
+        {
+          "id": "pelvis",
+          "label": "BELLY",
+          "bone_factor": 1.0,
+          "core": true
+        }
+      ]
+    },
+    {
+      "bone": "chest",
+      "label": "CHEST",
+      "parent": "pelvis",
+      "group": "torso",
+      "side": "",
+      "joint_in_parent": [
+        64.0,
+        0.0,
+        -2.0
+      ],
+      "world_at_rest": [
+        64.03,
+        0.0,
+        138.04
+      ],
+      "world_pitch_at_rest": 5.0,
+      "mass": 9.4,
+      "center_of_mass": [
+        38.0,
+        0.0,
+        0.0
+      ],
+      "inertia_kg_cm2": 15040.0,
+      "friction": 0.35,
+      "capsules": [
+        {
+          "tag": "body",
+          "from": [
+            12.0,
+            0.0,
+            0.0
+          ],
+          "to": [
+            62.0,
+            0.0,
+            2.0
+          ],
+          "radius": 40.0,
+          "unreal_sphyl_length": 50.04
+        }
+      ],
+      "joint": {
+        "pitch_min": -34.0,
+        "pitch_max": 38.0,
+        "yaw_half_range": 16.0,
+        "roll_half_range": 9.0,
+        "max_torque": 4400000.0,
+        "max_speed_deg_s": 515.7,
+        "sideways_motor": true
+      },
+      "combat": {
+        "weapon": 0.75,
+        "bone_strength": 13.0,
+        "toughness": 1.89,
+        "vital": true
+      },
+      "regions": [
+        {
+          "id": "chest",
+          "label": "CHEST",
+          "bone_factor": 1.0,
+          "core": true
+        }
+      ]
+    },
+    {
+      "bone": "neck",
+      "label": "NECK",
+      "parent": "chest",
+      "group": "neck",
+      "side": "",
+      "joint_in_parent": [
+        80.0,
+        0.0,
+        14.0
+      ],
+      "world_at_rest": [
+        142.51,
+        0.0,
+        158.96
+      ],
+      "world_pitch_at_rest": 30.0,
+      "mass": 2.4,
+      "center_of_mass": [
+        20.0,
+        0.0,
+        0.0
+      ],
+      "inertia_kg_cm2": 1269.6,
+      "friction": 0.35,
+      "capsules": [
+        {
+          "tag": "body",
+          "from": [
+            6.0,
+            0.0,
+            0.0
+          ],
+          "to": [
+            34.0,
+            0.0,
+            0.0
+          ],
+          "radius": 25.0,
+          "unreal_sphyl_length": 28.0
+        }
+      ],
+      "joint": {
+        "pitch_min": -66.0,
+        "pitch_max": 58.0,
+        "yaw_half_range": 30.0,
+        "roll_half_range": 14.0,
+        "max_torque": 1500000.0,
+        "max_speed_deg_s": 630.3,
+        "sideways_motor": true
+      },
+      "combat": {
+        "weapon": 0.5,
+        "bone_strength": 9.5,
+        "toughness": 1.35,
+        "vital": true
+      },
+      "regions": [
+        {
+          "id": "neck",
+          "label": "NECK",
+          "bone_factor": 1.0,
+          "core": false
+        }
+      ]
+    },
+    {
+      "bone": "head",
+      "label": "HEAD",
+      "parent": "neck",
+      "group": "head",
+      "side": "",
+      "joint_in_parent": [
+        40.0,
+        0.0,
+        2.0
+      ],
+      "world_at_rest": [
+        176.15,
+        0.0,
+        180.69
+      ],
+      "world_pitch_at_rest": -4.0,
+      "mass": 3.0,
+      "center_of_mass": [
+        24.0,
+        0.0,
+        4.0
+      ],
+      "inertia_kg_cm2": 2352.0,
+      "friction": 0.35,
+      "capsules": [
+        {
+          "tag": "body",
+          "from": [
+            10.0,
+            0.0,
+            7.0
+          ],
+          "to": [
+            24.0,
+            0.0,
+            7.0
+          ],
+          "radius": 30.0,
+          "unreal_sphyl_length": 14.0
+        },
+        {
+          "tag": "snout",
+          "from": [
+            38.0,
+            0.0,
+            0.0
+          ],
+          "to": [
+            56.0,
+            0.0,
+            -1.0
+          ],
+          "radius": 13.0,
+          "unreal_sphyl_length": 18.028
+        }
+      ],
+      "joint": {
+        "pitch_min": -52.0,
+        "pitch_max": 52.0,
+        "yaw_half_range": 24.0,
+        "roll_half_range": 14.0,
+        "max_torque": 950000.0,
+        "max_speed_deg_s": 687.5,
+        "sideways_motor": true
+      },
+      "combat": {
+        "weapon": 0.75,
+        "bone_strength": 9.5,
+        "toughness": 2.17,
+        "vital": true
+      },
+      "regions": [
+        {
+          "id": "head",
+          "label": "HEAD",
+          "bone_factor": 1.0,
+          "core": false
+        }
+      ]
+    },
+    {
+      "bone": "jaw",
+      "label": "JAW",
+      "parent": "head",
+      "group": "jaw",
+      "side": "",
+      "joint_in_parent": [
+        22.0,
+        0.0,
+        -12.0
+      ],
+      "world_at_rest": [
+        197.26,
+        0.0,
+        167.19
+      ],
+      "world_pitch_at_rest": -6.0,
+      "mass": 0.8,
+      "center_of_mass": [
+        20.0,
+        0.0,
+        -5.0
+      ],
+      "inertia_kg_cm2": 204.8,
+      "friction": 0.35,
+      "capsules": [
+        {
+          "tag": "body",
+          "from": [
+            8.0,
+            0.0,
+            -7.0
+          ],
+          "to": [
+            36.0,
+            0.0,
+            -7.0
+          ],
+          "radius": 7.0,
+          "unreal_sphyl_length": 28.0
+        }
+      ],
+      "joint": {
+        "pitch_min": -52.0,
+        "pitch_max": 3.0,
+        "yaw_half_range": 0.0,
+        "roll_half_range": 0.0,
+        "max_torque": 560000.0,
+        "max_speed_deg_s": 1031.3,
+        "sideways_motor": false
+      },
+      "combat": {
+        "weapon": 0.2,
+        "bone_strength": 7.0,
+        "toughness": 0.8,
+        "vital": false
+      },
+      "regions": [
+        {
+          "id": "jaw",
+          "label": "JAW",
+          "bone_factor": 1.0,
+          "core": false
+        }
+      ]
+    },
+    {
+      "bone": "tail_1",
+      "label": "TAIL",
+      "parent": "pelvis",
+      "group": "tail",
+      "side": "",
+      "joint_in_parent": [
+        -30.0,
+        0.0,
+        14.0
+      ],
+      "world_at_rest": [
+        -30.47,
+        0.0,
+        150.75
+      ],
+      "world_pitch_at_rest": 30.0,
+      "mass": 1.0,
+      "center_of_mass": [
+        -26.0,
+        0.0,
+        0.0
+      ],
+      "inertia_kg_cm2": 477.0,
+      "friction": 0.35,
+      "capsules": [
+        {
+          "tag": "body",
+          "from": [
+            -4.0,
+            0.0,
+            0.0
+          ],
+          "to": [
+            -52.0,
+            0.0,
+            0.0
+          ],
+          "radius": 9.0,
+          "unreal_sphyl_length": 48.0
+        }
+      ],
+      "joint": {
+        "pitch_min": -70.0,
+        "pitch_max": 45.0,
+        "yaw_half_range": 34.0,
+        "roll_half_range": 6.0,
+        "max_torque": 600000.0,
+        "max_speed_deg_s": 630.3,
+        "sideways_motor": true
+      },
+      "combat": {
+        "weapon": 0.3,
+        "bone_strength": 5.0,
+        "toughness": 1.0,
+        "vital": false
+      },
+      "regions": [
+        {
+          "id": "tail_1",
+          "label": "TAIL",
+          "bone_factor": 1.0,
+          "core": false
+        }
+      ]
+    },
+    {
+      "bone": "tail_2",
+      "label": "TAIL",
+      "parent": "tail_1",
+      "group": "tail",
+      "side": "",
+      "joint_in_parent": [
+        -52.0,
+        0.0,
+        0.0
+      ],
+      "world_at_rest": [
+        -75.5,
+        0.0,
+        124.75
+      ],
+      "world_pitch_at_rest": 4.0,
+      "mass": 0.7,
+      "center_of_mass": [
+        -25.0,
+        0.0,
+        0.0
+      ],
+      "inertia_kg_cm2": 308.7,
+      "friction": 0.35,
+      "capsules": [
+        {
+          "tag": "body",
+          "from": [
+            -4.0,
+            0.0,
+            0.0
+          ],
+          "to": [
+            -50.0,
+            0.0,
+            0.0
+          ],
+          "radius": 8.0,
+          "unreal_sphyl_length": 46.0
+        }
+      ],
+      "joint": {
+        "pitch_min": -55.0,
+        "pitch_max": 40.0,
+        "yaw_half_range": 34.0,
+        "roll_half_range": 6.0,
+        "max_torque": 300000.0,
+        "max_speed_deg_s": 687.5,
+        "sideways_motor": true
+      },
+      "combat": {
+        "weapon": 0.3,
+        "bone_strength": 4.5,
+        "toughness": 1.0,
+        "vital": false
+      },
+      "regions": [
+        {
+          "id": "tail_2",
+          "label": "TAIL",
+          "bone_factor": 1.0,
+          "core": false
+        }
+      ]
+    },
+    {
+      "bone": "tail_3",
+      "label": "TAIL",
+      "parent": "tail_2",
+      "group": "tail",
+      "side": "",
+      "joint_in_parent": [
+        -50.0,
+        0.0,
+        0.0
+      ],
+      "world_at_rest": [
+        -125.38,
+        0.0,
+        121.26
+      ],
+      "world_pitch_at_rest": -26.0,
+      "mass": 0.5,
+      "center_of_mass": [
+        -24.0,
+        0.0,
+        0.0
+      ],
+      "inertia_kg_cm2": 203.2,
+      "friction": 0.35,
+      "capsules": [
+        {
+          "tag": "body",
+          "from": [
+            -4.0,
+            0.0,
+            0.0
+          ],
+          "to": [
+            -48.0,
+            0.0,
+            0.0
+          ],
+          "radius": 8.0,
+          "unreal_sphyl_length": 44.0
+        }
+      ],
+      "joint": {
+        "pitch_min": -55.0,
+        "pitch_max": 40.0,
+        "yaw_half_range": 34.0,
+        "roll_half_range": 6.0,
+        "max_torque": 140000.0,
+        "max_speed_deg_s": 744.8,
+        "sideways_motor": true
+      },
+      "combat": {
+        "weapon": 0.3,
+        "bone_strength": 4.0,
+        "toughness": 1.0,
+        "vital": false
+      },
+      "regions": [
+        {
+          "id": "tail_3",
+          "label": "TAIL",
+          "bone_factor": 1.0,
+          "core": false
+        }
+      ]
+    },
+    {
+      "bone": "upper_arm_r",
+      "label": "RIGHT UPPER ARM",
+      "parent": "chest",
+      "group": "arm",
+      "side": "r",
+      "joint_in_parent": [
+        58.0,
+        25.0,
+        -18.0
+      ],
+      "world_at_rest": [
+        123.38,
+        25.0,
+        125.17
+      ],
+      "world_pitch_at_rest": -18.0,
+      "mass": 2.4,
+      "center_of_mass": [
+        0.0,
+        0.0,
+        -26.0
+      ],
+      "inertia_kg_cm2": 1058.4,
+      "friction": 0.35,
+      "capsules": [
+        {
+          "tag": "body",
+          "from": [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          "to": [
+            0.0,
+            0.0,
+            -50.0
+          ],
+          "radius": 17.0,
+          "unreal_sphyl_length": 46.0
+        }
+      ],
+      "joint": {
+        "pitch_min": -66.0,
+        "pitch_max": 168.0,
+        "yaw_half_range": 0.0,
+        "roll_half_range": 30.0,
+        "max_torque": 2700000.0,
+        "max_speed_deg_s": 945.4,
+        "sideways_motor": true
+      },
+      "combat": {
+        "weapon": 0.65,
+        "bone_strength": 6.4,
+        "toughness": 0.95,
+        "vital": false
+      },
+      "regions": [
+        {
+          "id": "upper_arm",
+          "label": "RIGHT UPPER ARM",
+          "bone_factor": 1.0,
+          "core": false
+        },
+        {
+          "id": "shoulder",
+          "label": "RIGHT SHOULDER",
+          "bone_factor": 1.2,
+          "core": false
+        }
+      ]
+    },
+    {
+      "bone": "forearm_r",
+      "label": "RIGHT FOREPAW",
+      "parent": "upper_arm_r",
+      "group": "arm",
+      "side": "r",
+      "joint_in_parent": [
+        0.0,
+        0.0,
+        -58.0
+      ],
+      "world_at_rest": [
+        105.46,
+        25.0,
+        70.0
+      ],
+      "world_pitch_at_rest": 10.0,
+      "mass": 1.9,
+      "center_of_mass": [
+        3.0,
+        0.0,
+        -34.0
+      ],
+      "inertia_kg_cm2": 1005.1,
+      "friction": 1.4,
+      "capsules": [
+        {
+          "tag": "body",
+          "from": [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          "to": [
+            1.0,
+            0.0,
+            -50.0
+          ],
+          "radius": 12.0,
+          "unreal_sphyl_length": 46.011
+        },
+        {
+          "tag": "paw",
+          "from": [
+            4.0,
+            0.0,
+            -58.0
+          ],
+          "to": [
+            12.0,
+            0.0,
+            -60.0
+          ],
+          "radius": 13.0,
+          "unreal_sphyl_length": 8.246
+        },
+        {
+          "tag": "claw",
+          "from": [
+            24.0,
+            0.0,
+            -59.0
+          ],
+          "to": [
+            31.0,
+            0.0,
+            -64.0
+          ],
+          "radius": 5.0,
+          "unreal_sphyl_length": 8.602
+        }
+      ],
+      "joint": {
+        "pitch_min": -24.0,
+        "pitch_max": 116.0,
+        "yaw_half_range": 0.0,
+        "roll_half_range": 0.0,
+        "max_torque": 1700000.0,
+        "max_speed_deg_s": 1031.3,
+        "sideways_motor": false
+      },
+      "combat": {
+        "weapon": 0.85,
+        "bone_strength": 5.8,
+        "toughness": 0.9,
+        "vital": false
+      },
+      "regions": [
+        {
+          "id": "lower_arm",
+          "label": "RIGHT LOWER ARM",
+          "bone_factor": 1.0,
+          "core": false
+        },
+        {
+          "id": "hand",
+          "label": "RIGHT PAW",
+          "bone_factor": 0.8,
+          "core": false
+        }
+      ]
+    },
+    {
+      "bone": "upper_arm_l",
+      "label": "LEFT UPPER ARM",
+      "parent": "chest",
+      "group": "arm",
+      "side": "l",
+      "joint_in_parent": [
+        62.55,
+        -25.0,
+        -16.95
+      ],
+      "world_at_rest": [
+        127.82,
+        -25.0,
+        126.61
+      ],
+      "world_pitch_at_rest": -4.0,
+      "mass": 2.4,
+      "center_of_mass": [
+        0.0,
+        0.0,
+        -26.0
+      ],
+      "inertia_kg_cm2": 1058.4,
+      "friction": 0.35,
+      "capsules": [
+        {
+          "tag": "body",
+          "from": [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          "to": [
+            0.0,
+            0.0,
+            -50.0
+          ],
+          "radius": 17.0,
+          "unreal_sphyl_length": 46.0
+        }
+      ],
+      "joint": {
+        "pitch_min": -66.0,
+        "pitch_max": 168.0,
+        "yaw_half_range": 0.0,
+        "roll_half_range": 30.0,
+        "max_torque": 2700000.0,
+        "max_speed_deg_s": 945.4,
+        "sideways_motor": true
+      },
+      "combat": {
+        "weapon": 0.65,
+        "bone_strength": 6.4,
+        "toughness": 0.95,
+        "vital": false
+      },
+      "regions": [
+        {
+          "id": "upper_arm",
+          "label": "LEFT UPPER ARM",
+          "bone_factor": 1.0,
+          "core": false
+        },
+        {
+          "id": "shoulder",
+          "label": "LEFT SHOULDER",
+          "bone_factor": 1.2,
+          "core": false
+        }
+      ]
+    },
+    {
+      "bone": "forearm_l",
+      "label": "LEFT FOREPAW",
+      "parent": "upper_arm_l",
+      "group": "arm",
+      "side": "l",
+      "joint_in_parent": [
+        0.0,
+        0.0,
+        -58.0
+      ],
+      "world_at_rest": [
+        123.77,
+        -25.0,
+        68.75
+      ],
+      "world_pitch_at_rest": 14.0,
+      "mass": 1.9,
+      "center_of_mass": [
+        3.0,
+        0.0,
+        -34.0
+      ],
+      "inertia_kg_cm2": 1005.1,
+      "friction": 1.4,
+      "capsules": [
+        {
+          "tag": "body",
+          "from": [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          "to": [
+            1.0,
+            0.0,
+            -50.0
+          ],
+          "radius": 12.0,
+          "unreal_sphyl_length": 46.011
+        },
+        {
+          "tag": "paw",
+          "from": [
+            4.0,
+            0.0,
+            -58.0
+          ],
+          "to": [
+            12.0,
+            0.0,
+            -60.0
+          ],
+          "radius": 13.0,
+          "unreal_sphyl_length": 8.246
+        },
+        {
+          "tag": "claw",
+          "from": [
+            24.0,
+            0.0,
+            -59.0
+          ],
+          "to": [
+            31.0,
+            0.0,
+            -64.0
+          ],
+          "radius": 5.0,
+          "unreal_sphyl_length": 8.602
+        }
+      ],
+      "joint": {
+        "pitch_min": -24.0,
+        "pitch_max": 116.0,
+        "yaw_half_range": 0.0,
+        "roll_half_range": 0.0,
+        "max_torque": 1700000.0,
+        "max_speed_deg_s": 1031.3,
+        "sideways_motor": false
+      },
+      "combat": {
+        "weapon": 0.85,
+        "bone_strength": 5.8,
+        "toughness": 0.9,
+        "vital": false
+      },
+      "regions": [
+        {
+          "id": "lower_arm",
+          "label": "LEFT LOWER ARM",
+          "bone_factor": 1.0,
+          "core": false
+        },
+        {
+          "id": "hand",
+          "label": "LEFT PAW",
+          "bone_factor": 0.8,
+          "core": false
+        }
+      ]
+    },
+    {
+      "bone": "thigh_r",
+      "label": "RIGHT THIGH",
+      "parent": "pelvis",
+      "group": "leg",
+      "side": "r",
+      "joint_in_parent": [
+        -8.0,
+        20.0,
+        -16.0
+      ],
+      "world_at_rest": [
+        -7.44,
+        20.0,
+        121.54
+      ],
+      "world_pitch_at_rest": 32.0,
+      "mass": 3.2,
+      "center_of_mass": [
+        0.0,
+        0.0,
+        -24.0
+      ],
+      "inertia_kg_cm2": 1548.8,
+      "friction": 0.35,
+      "capsules": [
+        {
+          "tag": "body",
+          "from": [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          "to": [
+            0.0,
+            0.0,
+            -44.0
+          ],
+          "radius": 21.0,
+          "unreal_sphyl_length": 40.0
+        }
+      ],
+      "joint": {
+        "pitch_min": -70.0,
+        "pitch_max": 74.0,
+        "yaw_half_range": 0.0,
+        "roll_half_range": 0.0,
+        "max_torque": 3800000.0,
+        "max_speed_deg_s": 744.8,
+        "sideways_motor": false
+      },
+      "combat": {
+        "weapon": 0.6,
+        "bone_strength": 7.6,
+        "toughness": 1.05,
+        "vital": false
+      },
+      "regions": [
+        {
+          "id": "upper_leg",
+          "label": "RIGHT UPPER LEG",
+          "bone_factor": 1.0,
+          "core": false
+        },
+        {
+          "id": "hip",
+          "label": "RIGHT HIP",
+          "bone_factor": 1.25,
+          "core": false
+        }
+      ]
+    },
+    {
+      "bone": "shin_r",
+      "label": "RIGHT HIND PAW",
+      "parent": "thigh_r",
+      "group": "leg",
+      "side": "r",
+      "joint_in_parent": [
+        0.0,
+        0.0,
+        -54.0
+      ],
+      "world_at_rest": [
+        21.18,
+        20.0,
+        75.74
+      ],
+      "world_pitch_at_rest": -18.0,
+      "mass": 1.9,
+      "center_of_mass": [
+        6.0,
+        0.0,
+        -34.0
+      ],
+      "inertia_kg_cm2": 1005.1,
+      "friction": 1.4,
+      "capsules": [
+        {
+          "tag": "body",
+          "from": [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          "to": [
+            0.0,
+            0.0,
+            -46.0
+          ],
+          "radius": 11.0,
+          "unreal_sphyl_length": 42.0
+        },
+        {
+          "tag": "foot",
+          "from": [
+            -2.0,
+            0.0,
+            -58.0
+          ],
+          "to": [
+            28.0,
+            0.0,
+            -51.0
+          ],
+          "radius": 10.0,
+          "unreal_sphyl_length": 30.806
+        }
+      ],
+      "joint": {
+        "pitch_min": -98.0,
+        "pitch_max": 44.0,
+        "yaw_half_range": 0.0,
+        "roll_half_range": 0.0,
+        "max_torque": 2900000.0,
+        "max_speed_deg_s": 859.4,
+        "sideways_motor": false
+      },
+      "combat": {
+        "weapon": 0.9,
+        "bone_strength": 6.4,
+        "toughness": 0.95,
+        "vital": false
+      },
+      "regions": [
+        {
+          "id": "lower_leg",
+          "label": "RIGHT LOWER LEG",
+          "bone_factor": 1.0,
+          "core": false
+        },
+        {
+          "id": "foot",
+          "label": "RIGHT FOOT",
+          "bone_factor": 0.8,
+          "core": false
+        }
+      ]
+    },
+    {
+      "bone": "thigh_l",
+      "label": "LEFT THIGH",
+      "parent": "pelvis",
+      "group": "leg",
+      "side": "l",
+      "joint_in_parent": [
+        -2.05,
+        -20.0,
+        -14.95
+      ],
+      "world_at_rest": [
+        -1.53,
+        -20.0,
+        122.8
+      ],
+      "world_pitch_at_rest": 23.0,
+      "mass": 3.2,
+      "center_of_mass": [
+        0.0,
+        0.0,
+        -24.0
+      ],
+      "inertia_kg_cm2": 1548.8,
+      "friction": 0.35,
+      "capsules": [
+        {
+          "tag": "body",
+          "from": [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          "to": [
+            0.0,
+            0.0,
+            -44.0
+          ],
+          "radius": 21.0,
+          "unreal_sphyl_length": 40.0
+        }
+      ],
+      "joint": {
+        "pitch_min": -70.0,
+        "pitch_max": 74.0,
+        "yaw_half_range": 0.0,
+        "roll_half_range": 0.0,
+        "max_torque": 3800000.0,
+        "max_speed_deg_s": 744.8,
+        "sideways_motor": false
+      },
+      "combat": {
+        "weapon": 0.6,
+        "bone_strength": 7.6,
+        "toughness": 1.05,
+        "vital": false
+      },
+      "regions": [
+        {
+          "id": "upper_leg",
+          "label": "LEFT UPPER LEG",
+          "bone_factor": 1.0,
+          "core": false
+        },
+        {
+          "id": "hip",
+          "label": "LEFT HIP",
+          "bone_factor": 1.25,
+          "core": false
+        }
+      ]
+    },
+    {
+      "bone": "shin_l",
+      "label": "LEFT HIND PAW",
+      "parent": "thigh_l",
+      "group": "leg",
+      "side": "l",
+      "joint_in_parent": [
+        0.0,
+        0.0,
+        -54.0
+      ],
+      "world_at_rest": [
+        19.57,
+        -20.0,
+        73.09
+      ],
+      "world_pitch_at_rest": -22.0,
+      "mass": 1.9,
+      "center_of_mass": [
+        6.0,
+        0.0,
+        -34.0
+      ],
+      "inertia_kg_cm2": 1005.1,
+      "friction": 1.4,
+      "capsules": [
+        {
+          "tag": "body",
+          "from": [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          "to": [
+            0.0,
+            0.0,
+            -46.0
+          ],
+          "radius": 11.0,
+          "unreal_sphyl_length": 42.0
+        },
+        {
+          "tag": "foot",
+          "from": [
+            -2.0,
+            0.0,
+            -58.0
+          ],
+          "to": [
+            28.0,
+            0.0,
+            -51.0
+          ],
+          "radius": 10.0,
+          "unreal_sphyl_length": 30.806
+        }
+      ],
+      "joint": {
+        "pitch_min": -98.0,
+        "pitch_max": 44.0,
+        "yaw_half_range": 0.0,
+        "roll_half_range": 0.0,
+        "max_torque": 2900000.0,
+        "max_speed_deg_s": 859.4,
+        "sideways_motor": false
+      },
+      "combat": {
+        "weapon": 0.9,
+        "bone_strength": 6.4,
+        "toughness": 0.95,
+        "vital": false
+      },
+      "regions": [
+        {
+          "id": "lower_leg",
+          "label": "LEFT LOWER LEG",
+          "bone_factor": 1.0,
+          "core": false
+        },
+        {
+          "id": "foot",
+          "label": "LEFT FOOT",
+          "bone_factor": 0.8,
+          "core": false
+        }
+      ]
+    }
+  ],
+  "end_bones": [
+    {
+      "bone": "hand_r",
+      "parent": "forearm_r",
+      "world_at_rest": [
+        118.08,
+        25.0,
+        18.26
+      ],
+      "in_parent": [
+        3.45,
+        0.0,
+        -53.15
+      ]
+    },
+    {
+      "bone": "hand_l",
+      "parent": "forearm_l",
+      "world_at_rest": [
+        139.98,
+        -25.0,
+        18.01
+      ],
+      "in_parent": [
+        3.45,
+        0.0,
+        -53.15
+      ]
+    },
+    {
+      "bone": "foot_r",
+      "parent": "shin_r",
+      "world_at_rest": [
+        10.37,
+        20.0,
+        27.76
+      ],
+      "in_parent": [
+        4.55,
+        0.0,
+        -48.97
+      ]
+    },
+    {
+      "bone": "foot_l",
+      "parent": "shin_l",
+      "world_at_rest": [
+        5.44,
+        -20.0,
+        25.97
+      ],
+      "in_parent": [
+        4.55,
+        0.0,
+        -48.97
+      ]
+    }
+  ],
+  "eyes": [
+    {
+      "in_head": [
+        35.2,
+        12.2,
+        13.4
+      ],
+      "radius": 4.0,
+      "iris": "#8a6a16",
+      "slit": 0.35
+    },
+    {
+      "in_head": [
+        35.2,
+        -12.2,
+        13.4
+      ],
+      "radius": 4.0,
+      "iris": "#8a6a16",
+      "slit": 0.35
+    }
+  ],
+  "jaw_gape_in_mesh_deg": 28.0
+}

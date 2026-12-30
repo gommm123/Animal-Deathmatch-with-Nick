@@ -1,0 +1,12 @@
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.sln
+Packaged/
+
+# Caches and logs that Unreal and Godot make by themselves
+.godot/
+Build/Windows/FileOpenOrder/
+__pycache__/

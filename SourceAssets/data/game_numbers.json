@@ -1,0 +1,1585 @@
+{
+  "tuning": {
+    "joint_strength": 1.0,
+    "hold_strength": 0.8,
+    "motor_softness": 0.3,
+    "joint_speed": 1.0,
+    "joint_damping": 0.7,
+    "righting_strength": 1.25,
+    "fall_angle": 62.0,
+    "balance_loss_per_force": 0.085,
+    "balance_recovery": 0.4,
+    "bad_leg_drain": 1.15,
+    "down_time": 0.7,
+    "flail_recovery": 1.2,
+    "walk_assist": 0.8,
+    "walk_speed": 175.0,
+    "gait_rate": 1.0,
+    "planted_leg_boost": 2.4,
+    "swing_lunge": 34.0,
+    "min_impact_speed": 280.0,
+    "min_impact_force": 1.3,
+    "blunt_damage": 2.8,
+    "claw_damage": 0.8,
+    "bite_damage": 1.0,
+    "bone_strength": 1.0,
+    "knockback": 1.0,
+    "ground_damage": 0.3,
+    "hit_cooldown": 0.26,
+    "injury_vulnerability": 0.7,
+    "bleed_rate": 0.52,
+    "clotting": 0.07,
+    "head_trauma": 1.0,
+    "consciousness_recovery": 5.0,
+    "concussion_recovery": 0.06,
+    "knockout_count": 6.0,
+    "screen_shake": 1.0,
+    "hit_stop": 1.0
+  },
+  "damage_model": {
+    "MAX_SINGLE_HIT": 42.0,
+    "MAX_VITAL_HIT": 11.0,
+    "VITAL_SHARE": 0.72
+  },
+  "joint_motor": {
+    "GAIN": 15.0
+  },
+  "body_part": {
+    "WORLD_LAYER": 1,
+    "MAX_SPEED": 22.0,
+    "MAX_SPIN": 24.0
+  },
+  "balance": {
+    "LEGS": [
+      [
+        "leg",
+        "shin_l",
+        "l",
+        1.0
+      ],
+      [
+        "leg",
+        "shin_r",
+        "r",
+        1.0
+      ],
+      [
+        "arm",
+        "forearm_l",
+        "l",
+        0.45
+      ],
+      [
+        "arm",
+        "forearm_r",
+        "r",
+        0.45
+      ]
+    ]
+  },
+  "bite": {
+    "OPEN_ENOUGH": 0.45,
+    "CRUSH_EVERY": 0.5,
+    "ROLL_SPEED": 9.0
+  },
+  "grab": {
+    "REACH": 0.18
+  },
+  "leap": {
+    "PUSH_TIME": 0.13,
+    "COOLDOWN": 0.45
+  },
+  "xray": {
+    "Kind": {
+      "NONE": 0,
+      "GLANCE": 1,
+      "FULL": 2
+    },
+    "SKULL_GLANCE": 3.4,
+    "SKULL_FULL": 9.0,
+    "BODY_GLANCE": 9.0,
+    "FULL_LENGTH": 1.22,
+    "GLANCE_LENGTH": 0.46,
+    "FULL_BREAK": 0.36,
+    "GLANCE_BREAK": 0.09,
+    "FULL_REST": 3.2,
+    "GLANCE_REST": 0.9
+  },
+  "camera": {
+    "three_quarter": 27.0,
+    "height_m": 1.35,
+    "lens_vertical_fov": 37.0,
+    "min_distance_m": 4.0,
+    "max_distance_m": 11.5,
+    "room": [
+      0.94,
+      0.66,
+      0.8
+    ]
+  },
+  "weather": {
+    "Kind": {
+      "CLEAR": 0,
+      "MIST": 1,
+      "RAIN": 2,
+      "STORM": 3
+    },
+    "NAMES": [
+      "CLEAR",
+      "MIST",
+      "RAIN",
+      "STORM"
+    ],
+    "SUN": [
+      -0.740000009536743,
+      0.600000023841858,
+      0.300000011920929
+    ],
+    "STATES": {
+      "0": {
+        "sun": 2.15,
+        "sun_color": "#ffe2b4",
+        "ambient": 0.62,
+        "ambient_color": "#a9c6cf",
+        "zenith": "#1f5f86",
+        "horizon": "#9cc4b4",
+        "cover": 0.36,
+        "cloud_lit": "#fff3df",
+        "cloud_dark": "#7f9ba3",
+        "disc": 1.0,
+        "haze": "#6fa79b",
+        "haze_depth": 62.0,
+        "haze_amount": 0.74,
+        "mist": 0.0035,
+        "shaft": 7.0,
+        "beam": 0.16,
+        "wet": 0.16,
+        "rain": 0.0,
+        "wind": 0.8,
+        "exposure": 0.92,
+        "fill": 0.55,
+        "rim": 1.1,
+        "torch": 1.6,
+        "saturation": 1.12
+      },
+      "1": {
+        "sun": 1.9,
+        "sun_color": "#ffd79a",
+        "ambient": 0.62,
+        "ambient_color": "#8fb8bd",
+        "zenith": "#24546a",
+        "horizon": "#8fb09a",
+        "cover": 0.5,
+        "cloud_lit": "#f3e4c4",
+        "cloud_dark": "#6d8a8c",
+        "disc": 0.85,
+        "haze": "#5f9a8c",
+        "haze_depth": 46.0,
+        "haze_amount": 0.84,
+        "mist": 0.0055,
+        "shaft": 8.0,
+        "beam": 0.3,
+        "wet": 0.38,
+        "rain": 0.0,
+        "wind": 0.6,
+        "exposure": 0.95,
+        "fill": 0.62,
+        "rim": 1.3,
+        "torch": 2.6,
+        "saturation": 1.12
+      },
+      "2": {
+        "sun": 0.85,
+        "sun_color": "#c4d6dc",
+        "ambient": 0.86,
+        "ambient_color": "#8ea9b8",
+        "zenith": "#35505e",
+        "horizon": "#7f9697",
+        "cover": 0.82,
+        "cloud_lit": "#a3b3b8",
+        "cloud_dark": "#44565f",
+        "disc": 0.0,
+        "haze": "#56787c",
+        "haze_depth": 40.0,
+        "haze_amount": 0.86,
+        "mist": 0.005,
+        "shaft": 2.5,
+        "beam": 0.02,
+        "wet": 0.92,
+        "rain": 0.75,
+        "wind": 1.5,
+        "exposure": 1.02,
+        "fill": 0.85,
+        "rim": 1.5,
+        "torch": 3.4,
+        "saturation": 1.1
+      },
+      "3": {
+        "sun": 0.45,
+        "sun_color": "#93a9c4",
+        "ambient": 0.72,
+        "ambient_color": "#6f86a6",
+        "zenith": "#172638",
+        "horizon": "#46586a",
+        "cover": 0.95,
+        "cloud_lit": "#66788a",
+        "cloud_dark": "#222f3e",
+        "disc": 0.0,
+        "haze": "#33485c",
+        "haze_depth": 38.0,
+        "haze_amount": 0.88,
+        "mist": 0.005,
+        "shaft": 0.8,
+        "beam": 0.0,
+        "wet": 1.0,
+        "rain": 1.0,
+        "wind": 2.6,
+        "exposure": 1.1,
+        "fill": 1.05,
+        "rim": 1.9,
+        "torch": 3.6,
+        "saturation": 1.1
+      }
+    }
+  },
+  "arena": {
+    "radius_m": 10.5,
+    "spawn_distance_m": 3.4,
+    "ground_friction": 1.5
+  },
+  "cpu_traits": {
+    "reaction": [
+      0.45,
+      0.28,
+      0.16
+    ],
+    "think": [
+      0.36,
+      0.2,
+      0.05
+    ],
+    "rest": [
+      1.3,
+      0.65,
+      0.05
+    ],
+    "noise": [
+      1.0,
+      0.5,
+      0.12
+    ],
+    "jaw_delay": [
+      0.3,
+      0.14,
+      0.08
+    ],
+    "thrash": [
+      2.5,
+      4.5,
+      7.0
+    ],
+    "guard": [
+      0.15,
+      0.55,
+      0.92
+    ],
+    "learn": [
+      0.0,
+      0.12,
+      0.25
+    ],
+    "lead": [
+      0.0,
+      0.0,
+      0.12
+    ],
+    "slop": [
+      45.0,
+      18.0,
+      4.0
+    ],
+    "abort": [
+      0.0,
+      0.0,
+      0.08
+    ],
+    "caution": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "insight": [
+      0.0,
+      0.25,
+      1.0
+    ],
+    "poise": [
+      0.0,
+      0.0,
+      0.38
+    ],
+    "stalk": [
+      1.0,
+      0.8,
+      0.12
+    ],
+    "sidestep": [
+      0.0,
+      0.35,
+      0.75
+    ]
+  },
+  "cpu_moves": {
+    "bear": {
+      "claw_r": {
+        "wind": [
+          [
+            "@in",
+            0.0,
+            -1.0
+          ],
+          [
+            "shoulder_r_up",
+            0.0,
+            -1.0
+          ],
+          [
+            "elbow_r_up",
+            0.0,
+            0.0
+          ]
+        ],
+        "ready": 0.3,
+        "wait": 0.6,
+        "strike": [
+          [
+            "@in",
+            0.0,
+            0.42
+          ],
+          [
+            "shoulder_r_down",
+            0.03,
+            0.42
+          ],
+          [
+            "elbow_r_down",
+            0.0,
+            0.34
+          ]
+        ],
+        "length": 0.42,
+        "reach": [
+          -75,
+          10
+        ]
+      },
+      "claw_l": {
+        "wind": [
+          [
+            "@in",
+            0.0,
+            -1.0
+          ],
+          [
+            "shoulder_l_up",
+            0.0,
+            -1.0
+          ],
+          [
+            "elbow_l_up",
+            0.0,
+            0.0
+          ]
+        ],
+        "ready": 0.3,
+        "wait": 0.6,
+        "strike": [
+          [
+            "@in",
+            0.0,
+            0.42
+          ],
+          [
+            "shoulder_l_down",
+            0.03,
+            0.42
+          ],
+          [
+            "elbow_l_down",
+            0.0,
+            0.34
+          ]
+        ],
+        "length": 0.42,
+        "reach": [
+          -75,
+          10
+        ]
+      },
+      "maul": {
+        "wind": [
+          [
+            "@in",
+            0.0,
+            -1.0
+          ],
+          [
+            "torso_up",
+            0.0,
+            -1.0
+          ],
+          [
+            "shoulder_r_up",
+            0.0,
+            -1.0
+          ],
+          [
+            "shoulder_l_up",
+            0.08,
+            -1.0
+          ]
+        ],
+        "ready": 0.56,
+        "wait": 0.6,
+        "strike": [
+          [
+            "@in",
+            0.0,
+            0.5
+          ],
+          [
+            "shoulder_r_down",
+            0.0,
+            0.4
+          ],
+          [
+            "elbow_r_down",
+            0.0,
+            0.35
+          ],
+          [
+            "shoulder_l_down",
+            0.14,
+            0.5
+          ],
+          [
+            "elbow_l_down",
+            0.14,
+            0.46
+          ],
+          [
+            "torso_down",
+            0.1,
+            0.5
+          ]
+        ],
+        "length": 0.5,
+        "reach": [
+          -50,
+          70
+        ]
+      },
+      "bite": {
+        "wind": [
+          [
+            "@in",
+            0.0,
+            -1.0
+          ],
+          [
+            "neck_up",
+            0.0,
+            0.2
+          ]
+        ],
+        "ready": 0.24,
+        "wait": 0.7,
+        "strike": [
+          [
+            "@in",
+            0.0,
+            0.5
+          ],
+          [
+            "neck_down",
+            0.0,
+            0.3
+          ],
+          [
+            "torso_down",
+            0.0,
+            0.3
+          ]
+        ],
+        "length": 0.5,
+        "reach": [
+          -80,
+          14
+        ],
+        "jaw": true
+      },
+      "charge": {
+        "wind": [
+          [
+            "leap",
+            0.0,
+            -1.0
+          ]
+        ],
+        "ready": 0.5,
+        "wait": 0.3,
+        "strike": [
+          [
+            "shoulder_r_up",
+            0.0,
+            0.25
+          ],
+          [
+            "shoulder_r_down",
+            0.3,
+            0.6
+          ],
+          [
+            "elbow_r_down",
+            0.3,
+            0.6
+          ]
+        ],
+        "length": 0.7,
+        "reach": [
+          -20,
+          210
+        ]
+      }
+    },
+    "gorilla": {
+      "overhand": {
+        "wind": [
+          [
+            "@in",
+            0.0,
+            -1.0
+          ],
+          [
+            "torso_up",
+            0.0,
+            -1.0
+          ],
+          [
+            "shoulder_r_up",
+            0.0,
+            -1.0
+          ],
+          [
+            "shoulder_l_up",
+            0.06,
+            -1.0
+          ]
+        ],
+        "ready": 0.62,
+        "wait": 0.8,
+        "strike": [
+          [
+            "@in",
+            0.0,
+            0.5
+          ],
+          [
+            "shoulder_r_down",
+            0.0,
+            0.45
+          ],
+          [
+            "elbow_r_down",
+            0.0,
+            0.4
+          ],
+          [
+            "shoulder_l_down",
+            0.07,
+            0.5
+          ],
+          [
+            "elbow_l_down",
+            0.05,
+            0.45
+          ],
+          [
+            "torso_down",
+            0.0,
+            0.42
+          ]
+        ],
+        "length": 0.5,
+        "reach": [
+          -60,
+          25
+        ]
+      },
+      "hammer_r": {
+        "wind": [
+          [
+            "@in",
+            0.0,
+            -1.0
+          ],
+          [
+            "shoulder_r_up",
+            0.0,
+            -1.0
+          ],
+          [
+            "elbow_r_up",
+            0.0,
+            0.32
+          ],
+          [
+            "torso_up",
+            0.0,
+            0.4
+          ]
+        ],
+        "ready": 0.4,
+        "wait": 0.8,
+        "strike": [
+          [
+            "@in",
+            0.0,
+            0.42
+          ],
+          [
+            "shoulder_r_down",
+            0.03,
+            0.42
+          ],
+          [
+            "elbow_r_down",
+            0.0,
+            0.34
+          ],
+          [
+            "torso_down",
+            0.05,
+            0.4
+          ]
+        ],
+        "length": 0.42,
+        "reach": [
+          -50,
+          38
+        ]
+      },
+      "hammer_l": {
+        "wind": [
+          [
+            "@in",
+            0.0,
+            -1.0
+          ],
+          [
+            "shoulder_l_up",
+            0.0,
+            -1.0
+          ],
+          [
+            "elbow_l_up",
+            0.0,
+            0.32
+          ],
+          [
+            "torso_up",
+            0.0,
+            0.4
+          ]
+        ],
+        "ready": 0.4,
+        "wait": 0.8,
+        "strike": [
+          [
+            "@in",
+            0.0,
+            0.42
+          ],
+          [
+            "shoulder_l_down",
+            0.03,
+            0.42
+          ],
+          [
+            "elbow_l_down",
+            0.0,
+            0.34
+          ],
+          [
+            "torso_down",
+            0.05,
+            0.4
+          ]
+        ],
+        "length": 0.42,
+        "reach": [
+          -50,
+          38
+        ]
+      },
+      "bite": {
+        "wind": [
+          [
+            "@in",
+            0.0,
+            -1.0
+          ],
+          [
+            "neck_up",
+            0.0,
+            0.2
+          ]
+        ],
+        "ready": 0.24,
+        "wait": 0.6,
+        "strike": [
+          [
+            "@in",
+            0.0,
+            0.5
+          ],
+          [
+            "neck_down",
+            0.0,
+            0.3
+          ],
+          [
+            "torso_down",
+            0.0,
+            0.3
+          ]
+        ],
+        "length": 0.45,
+        "reach": [
+          -80,
+          8
+        ],
+        "jaw": true
+      },
+      "drop": {
+        "wind": [
+          [
+            "leap",
+            0.0,
+            -1.0
+          ],
+          [
+            "shoulder_r_up",
+            0.2,
+            -1.0
+          ],
+          [
+            "shoulder_l_up",
+            0.2,
+            -1.0
+          ]
+        ],
+        "ready": 0.5,
+        "wait": 0.3,
+        "strike": [
+          [
+            "shoulder_r_up",
+            0.0,
+            0.22
+          ],
+          [
+            "shoulder_l_up",
+            0.0,
+            0.22
+          ],
+          [
+            "shoulder_r_down",
+            0.24,
+            0.65
+          ],
+          [
+            "shoulder_l_down",
+            0.24,
+            0.65
+          ],
+          [
+            "torso_down",
+            0.24,
+            0.6
+          ]
+        ],
+        "length": 0.7,
+        "reach": [
+          -50,
+          25
+        ]
+      }
+    },
+    "tiger": {
+      "pounce": {
+        "wind": [
+          [
+            "leap",
+            0.0,
+            -1.0
+          ]
+        ],
+        "ready": 0.36,
+        "wait": 0.5,
+        "strike": [
+          [
+            "shoulder_r_up",
+            0.0,
+            0.3
+          ],
+          [
+            "shoulder_l_up",
+            0.0,
+            0.3
+          ]
+        ],
+        "length": 0.75,
+        "reach": [
+          0,
+          215
+        ],
+        "grab": true,
+        "jaw": true
+      },
+      "leaping_maul": {
+        "wind": [
+          [
+            "leap",
+            0.0,
+            -1.0
+          ],
+          [
+            "torso_up",
+            0.25,
+            -1.0
+          ]
+        ],
+        "ready": 0.38,
+        "wait": 0.4,
+        "strike": [
+          [
+            "torso_up",
+            0.0,
+            0.1
+          ],
+          [
+            "shoulder_r_up",
+            0.0,
+            0.28
+          ],
+          [
+            "shoulder_l_up",
+            0.0,
+            0.34
+          ],
+          [
+            "shoulder_r_down",
+            0.3,
+            0.7
+          ],
+          [
+            "elbow_r_down",
+            0.3,
+            0.6
+          ],
+          [
+            "shoulder_l_down",
+            0.38,
+            0.75
+          ],
+          [
+            "elbow_l_down",
+            0.38,
+            0.7
+          ]
+        ],
+        "length": 0.8,
+        "reach": [
+          -40,
+          50
+        ]
+      },
+      "rake_r": {
+        "wind": [
+          [
+            "@in",
+            0.0,
+            -1.0
+          ],
+          [
+            "shoulder_r_up",
+            0.0,
+            -1.0
+          ],
+          [
+            "elbow_r_up",
+            0.0,
+            0.0
+          ]
+        ],
+        "ready": 0.26,
+        "wait": 0.6,
+        "strike": [
+          [
+            "@in",
+            0.0,
+            0.42
+          ],
+          [
+            "shoulder_r_down",
+            0.03,
+            0.42
+          ],
+          [
+            "elbow_r_down",
+            0.0,
+            0.34
+          ]
+        ],
+        "length": 0.42,
+        "reach": [
+          -70,
+          4
+        ]
+      },
+      "rake_l": {
+        "wind": [
+          [
+            "@in",
+            0.0,
+            -1.0
+          ],
+          [
+            "shoulder_l_up",
+            0.0,
+            -1.0
+          ],
+          [
+            "elbow_l_up",
+            0.0,
+            0.0
+          ]
+        ],
+        "ready": 0.26,
+        "wait": 0.6,
+        "strike": [
+          [
+            "@in",
+            0.0,
+            0.42
+          ],
+          [
+            "shoulder_l_down",
+            0.03,
+            0.42
+          ],
+          [
+            "elbow_l_down",
+            0.0,
+            0.34
+          ]
+        ],
+        "length": 0.42,
+        "reach": [
+          -70,
+          4
+        ]
+      },
+      "fury": {
+        "wind": [
+          [
+            "@in",
+            0.0,
+            -1.0
+          ],
+          [
+            "shoulder_r_up",
+            0.0,
+            -1.0
+          ]
+        ],
+        "ready": 0.18,
+        "wait": 0.4,
+        "strike": [
+          [
+            "@in",
+            0.0,
+            0.5
+          ],
+          [
+            "shoulder_r_down",
+            0.0,
+            0.22
+          ],
+          [
+            "elbow_r_down",
+            0.0,
+            0.2
+          ],
+          [
+            "shoulder_l_up",
+            0.0,
+            0.2
+          ],
+          [
+            "shoulder_l_down",
+            0.22,
+            0.44
+          ],
+          [
+            "elbow_l_down",
+            0.22,
+            0.42
+          ],
+          [
+            "shoulder_r_up",
+            0.24,
+            0.44
+          ],
+          [
+            "shoulder_r_down",
+            0.46,
+            0.68
+          ],
+          [
+            "elbow_r_down",
+            0.46,
+            0.66
+          ],
+          [
+            "shoulder_l_up",
+            0.46,
+            0.66
+          ],
+          [
+            "shoulder_l_down",
+            0.68,
+            0.9
+          ],
+          [
+            "elbow_l_down",
+            0.68,
+            0.9
+          ]
+        ],
+        "length": 0.92,
+        "reach": [
+          -60,
+          32
+        ]
+      },
+      "downward_rake": {
+        "wind": [
+          [
+            "@in",
+            0.0,
+            -1.0
+          ],
+          [
+            "shoulder_r_up",
+            0.0,
+            -1.0
+          ],
+          [
+            "elbow_r_up",
+            0.0,
+            0.288
+          ],
+          [
+            "torso_up",
+            0.0,
+            -1.0
+          ]
+        ],
+        "ready": 0.36,
+        "wait": 0.6,
+        "strike": [
+          [
+            "@in",
+            0.0,
+            0.42
+          ],
+          [
+            "shoulder_r_down",
+            0.03,
+            0.42
+          ],
+          [
+            "elbow_r_down",
+            0.0,
+            0.34
+          ],
+          [
+            "torso_down",
+            0.05,
+            0.4
+          ]
+        ],
+        "length": 0.42,
+        "reach": [
+          -50,
+          42
+        ]
+      },
+      "throat_clamp": {
+        "wind": [
+          [
+            "@in",
+            0.0,
+            -1.0
+          ],
+          [
+            "neck_up",
+            0.0,
+            -1.0
+          ],
+          [
+            "head_down",
+            0.1,
+            -1.0
+          ]
+        ],
+        "ready": 0.16,
+        "wait": 0.7,
+        "strike": [
+          [
+            "@in",
+            0.0,
+            0.5
+          ],
+          [
+            "neck_down",
+            0.0,
+            0.25
+          ]
+        ],
+        "length": 0.4,
+        "reach": [
+          -80,
+          12
+        ],
+        "jaw": true,
+        "grab": true
+      },
+      "kick_off": {
+        "wind": [
+          [
+            "leap",
+            0.0,
+            -1.0
+          ],
+          [
+            "@out",
+            0.1,
+            -1.0
+          ]
+        ],
+        "ready": 0.22,
+        "wait": 0.1,
+        "strike": [
+          [
+            "@out",
+            0.0,
+            0.3
+          ]
+        ],
+        "length": 0.45,
+        "reach": [
+          -140,
+          40
+        ]
+      }
+    },
+    "crocodile": {
+      "snap": {
+        "wind": [
+          [
+            "@in",
+            0.0,
+            -1.0
+          ],
+          [
+            "neck_up",
+            0.0,
+            0.14
+          ]
+        ],
+        "ready": 0.2,
+        "wait": 0.9,
+        "strike": [
+          [
+            "@in",
+            0.0,
+            0.5
+          ],
+          [
+            "neck_down",
+            0.0,
+            0.18
+          ]
+        ],
+        "length": 0.4,
+        "reach": [
+          -70,
+          0
+        ],
+        "jaw": true
+      },
+      "snap_lunge": {
+        "wind": [
+          [
+            "leap",
+            0.0,
+            -1.0
+          ]
+        ],
+        "ready": 0.26,
+        "wait": 0.5,
+        "strike": [],
+        "length": 0.55,
+        "reach": [
+          -40,
+          140
+        ],
+        "jaw": true
+      },
+      "ambush": {
+        "wind": [
+          [
+            "leap",
+            0.0,
+            -1.0
+          ],
+          [
+            "torso_down",
+            0.0,
+            -1.0
+          ]
+        ],
+        "ready": 0.42,
+        "wait": 0.7,
+        "strike": [],
+        "length": 0.7,
+        "reach": [
+          20,
+          160
+        ],
+        "jaw": true
+      },
+      "body_slam": {
+        "wind": [
+          [
+            "leap",
+            0.0,
+            -1.0
+          ],
+          [
+            "torso_up",
+            0.0,
+            -1.0
+          ]
+        ],
+        "ready": 0.42,
+        "wait": 0.4,
+        "strike": [
+          [
+            "torso_up",
+            0.0,
+            0.16
+          ],
+          [
+            "torso_down",
+            0.22,
+            0.6
+          ]
+        ],
+        "length": 0.7,
+        "reach": [
+          -40,
+          140
+        ]
+      },
+      "tail_whip": {
+        "wind": [
+          [
+            "turn",
+            0.0,
+            0.06
+          ]
+        ],
+        "ready": 0.08,
+        "wait": 0.1,
+        "strike": [
+          [
+            "@in",
+            0.0,
+            0.7
+          ],
+          [
+            "tail_up",
+            0.1,
+            0.6
+          ],
+          [
+            "tail_down",
+            0.6,
+            0.9
+          ],
+          [
+            "turn",
+            0.95,
+            1.02
+          ]
+        ],
+        "length": 1.1,
+        "reach": [
+          -60,
+          140
+        ]
+      }
+    }
+  },
+  "joint_actions": {
+    "shoulder_l_up": [
+      "upper_arm_l",
+      -1.0
+    ],
+    "shoulder_l_down": [
+      "upper_arm_l",
+      1.0
+    ],
+    "elbow_l_up": [
+      "forearm_l",
+      -1.0
+    ],
+    "elbow_l_down": [
+      "forearm_l",
+      1.0
+    ],
+    "shoulder_r_up": [
+      "upper_arm_r",
+      -1.0
+    ],
+    "shoulder_r_down": [
+      "upper_arm_r",
+      1.0
+    ],
+    "elbow_r_up": [
+      "forearm_r",
+      -1.0
+    ],
+    "elbow_r_down": [
+      "forearm_r",
+      1.0
+    ],
+    "hip_l_up": [
+      "thigh_l",
+      -1.0
+    ],
+    "hip_l_down": [
+      "thigh_l",
+      1.0
+    ],
+    "knee_l_up": [
+      "shin_l",
+      1.0
+    ],
+    "knee_l_down": [
+      "shin_l",
+      -1.0
+    ],
+    "hip_r_up": [
+      "thigh_r",
+      -1.0
+    ],
+    "hip_r_down": [
+      "thigh_r",
+      1.0
+    ],
+    "knee_r_up": [
+      "shin_r",
+      1.0
+    ],
+    "knee_r_down": [
+      "shin_r",
+      -1.0
+    ],
+    "neck_up": [
+      "neck",
+      -1.0
+    ],
+    "neck_down": [
+      "neck",
+      1.0
+    ],
+    "head_up": [
+      "head",
+      -1.0
+    ],
+    "head_down": [
+      "head",
+      1.0
+    ],
+    "jaw_open": [
+      "jaw",
+      1.0
+    ]
+  },
+  "body_actions": [
+    "torso_up",
+    "torso_down",
+    "walk_left",
+    "walk_right",
+    "tail_up",
+    "tail_down",
+    "leap",
+    "grab",
+    "turn",
+    "step_in",
+    "step_out"
+  ],
+  "action_labels": {
+    "shoulder_l_up": "Left shoulder: raise",
+    "shoulder_l_down": "Left shoulder: swing down",
+    "elbow_l_up": "Left elbow: curl",
+    "elbow_l_down": "Left elbow: extend",
+    "shoulder_r_up": "Right shoulder: raise",
+    "shoulder_r_down": "Right shoulder: swing down",
+    "elbow_r_up": "Right elbow: curl",
+    "elbow_r_down": "Right elbow: extend",
+    "hip_l_up": "Left hip: forward",
+    "hip_l_down": "Left hip: back",
+    "knee_l_up": "Left knee: bend",
+    "knee_l_down": "Left knee: extend",
+    "hip_r_up": "Right hip: forward",
+    "hip_r_down": "Right hip: back",
+    "knee_r_up": "Right knee: bend",
+    "knee_r_down": "Right knee: extend",
+    "neck_up": "Neck: up",
+    "neck_down": "Neck: down",
+    "head_up": "Head: tilt up",
+    "head_down": "Head: tilt down",
+    "jaw_open": "Jaw: hold to open, release to BITE",
+    "torso_up": "Torso: rear up",
+    "torso_down": "Torso: lean down",
+    "walk_left": "Shuffle left",
+    "walk_right": "Shuffle right",
+    "tail_up": "Tail: swing up",
+    "tail_down": "Tail: swing down",
+    "leap": "Leap: hold to crouch, release",
+    "grab": "Front paws: hold on",
+    "turn": "Turn around",
+    "step_in": "Sidestep: into the screen",
+    "step_out": "Sidestep: toward you"
+  },
+  "default_keys": {
+    "solo": {
+      "shoulder_l_up": "Q",
+      "shoulder_l_down": "A",
+      "elbow_l_up": "W",
+      "elbow_l_down": "S",
+      "shoulder_r_up": "E",
+      "shoulder_r_down": "D",
+      "elbow_r_up": "R",
+      "elbow_r_down": "F",
+      "hip_l_up": "U",
+      "hip_l_down": "J",
+      "knee_l_up": "I",
+      "knee_l_down": "K",
+      "hip_r_up": "O",
+      "hip_r_down": "L",
+      "knee_r_up": "P",
+      "knee_r_down": "Semicolon",
+      "neck_up": "T",
+      "neck_down": "G",
+      "head_up": "Y",
+      "head_down": "H",
+      "jaw_open": "Space",
+      "torso_up": "Up",
+      "torso_down": "Down",
+      "walk_left": "Left",
+      "walk_right": "Right",
+      "tail_up": "Z",
+      "tail_down": "X",
+      "grab": "C",
+      "leap": "V",
+      "turn": "B",
+      "step_in": "N",
+      "step_out": "M"
+    },
+    "p1": {
+      "shoulder_l_up": "1",
+      "shoulder_l_down": "Q",
+      "elbow_l_up": "2",
+      "elbow_l_down": "W",
+      "shoulder_r_up": "3",
+      "shoulder_r_down": "E",
+      "elbow_r_up": "4",
+      "elbow_r_down": "R",
+      "hip_l_up": "A",
+      "hip_l_down": "Z",
+      "knee_l_up": "S",
+      "knee_l_down": "X",
+      "hip_r_up": "D",
+      "hip_r_down": "C",
+      "knee_r_up": "F",
+      "knee_r_down": "V",
+      "neck_up": "5",
+      "neck_down": "T",
+      "head_up": "6",
+      "head_down": "Y",
+      "jaw_open": "Space",
+      "torso_up": "H",
+      "torso_down": "N",
+      "walk_left": "G",
+      "walk_right": "J",
+      "tail_up": "7",
+      "tail_down": "U",
+      "grab": "M",
+      "leap": "B",
+      "turn": "K",
+      "step_in": "8",
+      "step_out": "I"
+    },
+    "p2": {
+      "shoulder_l_up": "Kp 7",
+      "shoulder_l_down": "Kp 4",
+      "elbow_l_up": "Kp 8",
+      "elbow_l_down": "Kp 5",
+      "shoulder_r_up": "Kp 9",
+      "shoulder_r_down": "Kp 6",
+      "elbow_r_up": "Kp Subtract",
+      "elbow_r_down": "Kp Add",
+      "hip_l_up": "Kp 1",
+      "hip_l_down": "Kp 0",
+      "knee_l_up": "Kp 2",
+      "knee_l_down": "Kp Period",
+      "hip_r_up": "Kp 3",
+      "hip_r_down": "Kp Enter",
+      "knee_r_up": "Kp Divide",
+      "knee_r_down": "Kp Multiply",
+      "neck_up": "Home",
+      "neck_down": "End",
+      "head_up": "PageUp",
+      "head_down": "PageDown",
+      "jaw_open": "Delete",
+      "torso_up": "Up",
+      "torso_down": "Down",
+      "walk_left": "Left",
+      "walk_right": "Right",
+      "tail_up": "Backspace",
+      "tail_down": "BackSlash",
+      "grab": "Slash",
+      "leap": "Insert",
+      "turn": "Apostrophe",
+      "step_in": "BracketLeft",
+      "step_out": "BracketRight"
+    }
+  }
+}

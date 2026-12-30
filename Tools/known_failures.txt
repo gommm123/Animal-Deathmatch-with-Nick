@@ -1,0 +1,8 @@
+[bulk_slam] it throws itself up
+[bulk_stomp] forefeet come down
+[bulk_sweep] the head swings
+[box_dodge_slip] and it pays
+[fly_one_wing] camera keeps everyone
+[hook_throw] nothing stretches
+[foot_pivot_left] spins
+[beak_down] down on them
